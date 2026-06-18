@@ -418,3 +418,26 @@ alternatively, execute commands with ssh
 ssh -p 2220 bandit18@bandit.labs.overthewire.org ls
 ssh -p 2220 bandit18@bandit.labs.overthewire.org cat readme
 ```
+
+# bandit19
+> To gain access to the next level, you should use the setuid binary in the homedirectory. Execute it without arguments to find out how to use it. The password for this level can be found in the usual place (/etc/bandit_pass), after you have used the setuid binary.
+
+```bash
+./*
+```
+
+returns
+
+```
+Run a command as another user.
+  Example: ./bandit20-do whoami
+```
+
+so it's a more restricted version of `sudo` that only allows executing commands as bandit20
+
+```bash
+./* cat /etc/bandit_pass/bandit20
+```
+returns the password for bandit20
+
+
