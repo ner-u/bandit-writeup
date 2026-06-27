@@ -1,5 +1,10 @@
 ```bash
-ssh @bandit.labs.overthewire.org -p 2220
+sshpass -f /path/to/passwd/banditx ssh banditx@bandit.labs.overthewire.org -p 2220
+```
+
+execute the command and then start up a login shell when it completes.
+```bash
+ssh destination -t 'command; bash -l
 ```
 
 yank to clipboard: "+ y
@@ -440,4 +445,5 @@ so it's a more restricted version of `sudo` that only allows executing commands 
 ```
 returns the password for bandit20
 
+# bandit20
 
